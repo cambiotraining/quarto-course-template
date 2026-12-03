@@ -82,6 +82,9 @@ _site
 /.luarc.json
 
 **/*.quarto_ipynb
+
+# Positron logs
+snowflake.log
 EOF
 
 # add default README.md

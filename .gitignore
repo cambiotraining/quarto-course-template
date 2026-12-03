@@ -23,3 +23,6 @@ _site
 /.luarc.json
 
 **/*.quarto_ipynb
+
+# Positron logs
+snowflake.log
