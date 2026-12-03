@@ -2,7 +2,7 @@
 title: Adapting our template
 ---
 
-:::{.callout-tip}
+::: {.callout-tip}
 #### Citing us
 
 If you use this template for your course, please cite us as indicated on the [home page](../index.md).
@@ -21,20 +21,21 @@ Make sure to adapt the commands to your own username and chosen repository name.
 
 ## Copying the template
 
-We recommend **copying the template without keeping its history** rather than forking. This gives you a clean slate without maintaining a link to the original repository.
+We recommend **copying the template without keeping its history** rather than forking.
+This gives you a clean slate without maintaining a link to the original repository.
 
 1. Clone the template repository into a new local directory:
 
-  ```bash
-  git clone https://github.com/cambiotraining/quarto-course-template.git my-course
-  cd my-course
-  ```
+```bash
+git clone https://github.com/cambiotraining/quarto-course-template.git my-course
+cd my-course
+```
 
 2. Remove the `.git` directory to start without the repository's history:
 
-  ```bash
-  rm -rf .git
-  ```
+```bash
+rm -rf .git
+```
 
 ## Customising the theme
 
@@ -64,6 +65,7 @@ Before creating your own repository, update the template locally to match your b
   ```
 
 - Edit `my-theme/theme.scss` to adjust colours, fonts, and logos to match your branding.
+
 - Update the rest of `_quarto.yml` with your title, logo, social media links, and other details.
 
 ### Remove CRIT branding
@@ -111,11 +113,11 @@ git commit -m "Initial commit: customised course template"
 
 3. **Push your code** to GitHub:
 
-  ```bash
-  git branch -M main
-  git remote add origin https://github.com/yourusername/my-course.git
-  git push -u origin main
-  ```
+```bash
+git branch -M main
+git remote add origin https://github.com/yourusername/my-course.git
+git push -u origin main
+```
 
 ## Publish the site
 

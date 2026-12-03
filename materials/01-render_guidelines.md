@@ -12,8 +12,7 @@
 ## Introduction
 
 In the sections below, we detail how files/directories are organised and how you can build the course website locally.
-**Please only edit the files indicated in the instructions below.**
-If you need help with the site configuration, please get in touch with us so we can revise our template.
+**Please only edit the files indicated in the instructions below.** If you need help with the site configuration, please get in touch with us so we can revise our template.
 
 If you just need a reminder, here is a TLDR-summary:
 
@@ -22,28 +21,29 @@ If you just need a reminder, here is a TLDR-summary:
 - Edit `materials/_chapters.yml` to adjust the chapter layout.
 - Scripts to prepare the course data are in `data_prep/` and hand-written participant scripts are in `participant_scripts/`.
 - Data files and/or scripts for the participants are in `course_files/`.
-  - **Note:** `course_files/` is not tracked in git. It is a local copy of our _Dropbox_ folder.
+  - **Note:** `course_files/` is not tracked in git.
+    It is a local copy of our *Dropbox* folder.
     Download it with `bash utils/download_course_files.sh`.
     Do not edit it by hand: change the sources instead and re-upload to Dropbox.
     See `course_files/README.md` and `data_prep/README.md` for details.
-- Build the site locally with `quarto render`. Open the file `_site/index.html` to view your changes.
+- Build the site locally with `quarto render`.
+  Open the file `_site/index.html` to view your changes.
 - Add, commit and push changes to the repository.
   If using executable documents (`.Rmd`/`.qmd`), make sure to also push the `_freeze` directory.
 
 Make sure to also read our [**content development guidelines**](02-content_guidelines.md).
-
 
 ## Setup
 
 - Download and install [Quarto](https://quarto.org/docs/get-started/).
   - If you are developing materials using executable `.qmd` documents, it is recommended that you also install the extensions for your favourite IDE.
 - If you are developing materials using **JupyterLab** or **Jupyter Notebooks**, please install [Jupytext](https://jupytext.readthedocs.io/en/latest/install.html).
-  - Use the [paired notebook](https://jupytext.readthedocs.io/en/latest/paired-notebooks.html) feature to have synchronised `.ipynb`/`.qmd` files. Only `.qmd` files should be pushed to the repository (`.ipynb` files have been added to `.gitignore`).
+  - Use the [paired notebook](https://jupytext.readthedocs.io/en/latest/paired-notebooks.html) feature to have synchronised `.ipynb`/`.qmd` files.
+    Only `.qmd` files should be pushed to the repository (`.ipynb` files have been added to `.gitignore`).
 - Clone the course repository with `git clone`.
 
 You're now ready to start editing the course content.
-If you use either _VS Code_ or _RStudio_, we've included `*.code-workspace` and `*.Rproj` files that you can use to open your project in those programs, respectively.
-
+If you use either *VS Code* or *RStudio*, we've included `*.code-workspace` and `*.Rproj` files that you can use to open your project in those programs, respectively.
 
 ## Build the Site
 
@@ -57,14 +57,15 @@ You can also follow this workflow thereafter, every time you edit the materials.
 
 The website you are reading right now gives an example of how the course website will look like.
 
-
 ## File Organisation
 
 There are three things that you may edit:
 
 - Files in `materials/` - this contains all the markdown/notebook files with the written materials (rendered on the site).
-- Files in `data_prep/` - this contains scripts and configuration files needed to prepare data for the workshop, ideally from raw data to the final files used in class. See `data_prep/README.md` for details.
-- Files in `participant_scripts/` - this contains scripts that are written by hand for the participants to use during the course. See [Participant scripts](#participant-scripts) below.
+- Files in `data_prep/` - this contains scripts and configuration files needed to prepare data for the workshop, ideally from raw data to the final files used in class.
+  See `data_prep/README.md` for details.
+- Files in `participant_scripts/` - this contains scripts that are written by hand for the participants to use during the course.
+  See [Participant scripts](#participant-scripts) below.
 - The `index.md` file - this is the homepage for the course.
 
 You will also likely use `course_files/`, but you should avoid editing those by hand.
@@ -80,11 +81,16 @@ As mentioned in [Setup], if you are using Jupyter Notebooks, make sure to use Ju
 
 The following conventions should be used:
 
-- Please name your files with a two-digit numeric prefix. For example `01-first_lesson.md`.
+- Please name your files with a two-digit numeric prefix.
+  For example `01-first_lesson.md`.
   Use relatively descriptive names for the files (unlike this example!).
-- _Always_ start your files with a level 1 header, which will render as the title for the chapter.
+
+- *Always* start your files with a level 1 header, which will render as the title for the chapter.
   For example, the page you are reading starts with `# Course Rendering`.
-- Optionally, you can organise your files into sub-directories, if they are all part of a logical section of materials. This is up to personal preference. For example:
+
+- Optionally, you can organise your files into sub-directories, if they are all part of a logical section of materials.
+  This is up to personal preference.
+  For example:
   ```
   course_folder
     |_ materials
@@ -95,6 +101,7 @@ The following conventions should be used:
                |_ 01-first_lesson_in_section2.md
                |_ 02-second_lesson_in_section2.md
   ```
+
 - If you want to create slides using Quarto ([documentation](https://quarto.org/docs/presentations/)), please include them in a directory `materials/<optional_section_folder>/slides/`.
 
 ### Course Files & Data
@@ -154,7 +161,6 @@ Equally, if you don't need to distribute scripts or data with your course (e.g. 
 The `index.md` file (at the root of the directory) will become the homepage for the course.
 This file can be edited towards the end of the material development, following the instructions given there.
 You can see an example on the [homepage](../index.md) of this website.
-
 
 ## Sidebar
 

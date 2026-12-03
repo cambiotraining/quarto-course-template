@@ -8,13 +8,11 @@ title: Template Page
 - Bulleted list of learning objectives
 :::
 
-
 ## Section
 
-Headings for material sections start at level 2. 
+Headings for material sections start at level 2.
 
 More guidelines for content available here: https://cambiotraining.github.io/quarto-course-template/materials/02-content_guidelines.html
-
 
 ## Summary
 
