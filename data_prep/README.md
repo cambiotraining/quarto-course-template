@@ -26,7 +26,7 @@ participant_scripts/  →  (copy)  ───────────┘
 **Getting `course_files/`** (everyone else, e.g. after a fresh clone):
 
 ```
-utils/download_course_data.sh:
+utils/download_course_files.sh:
   Dropbox  →  course_files/
 ```
 

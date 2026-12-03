@@ -11,7 +11,7 @@ See [`../data_prep/README.md`](../data_prep/README.md) for how the data is produ
 From the root of the repository:
 
 ```bash
-bash utils/download_course_data.sh
+bash utils/download_course_files.sh
 ```
 
 This downloads the files from Dropbox into `course_files/`.
@@ -22,7 +22,7 @@ The materials run with `course_files/` as the working directory, so paths in the
 
 ## Updating the files (course developers)
 
-1. **Start from a consistent copy.** If you only want to update part of the folder (e.g. just the scripts), run `bash utils/download_course_data.sh` first, so the parts you aren't touching match Dropbox.
+1. **Start from a consistent copy.** If you only want to update part of the folder (e.g. just the scripts), run `bash utils/download_course_files.sh` first, so the parts you aren't touching match Dropbox.
    If you are rebuilding everything, you can skip this.
 2. **Rebuild what changed.**
    - Data: run the relevant scripts in `data_prep/`.
