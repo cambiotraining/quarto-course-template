@@ -4,7 +4,7 @@ This repository contains a template for our courses, which are built using [Quar
 
 ## Training Developers
 
-See our [course template page](https://cambiotraining.github.io/quarto-course-template/materials.html) for guidelines on setup, how to render the course site, how files/directories are organised, and some of the conventions used for lesson content.
+See our [course template page](https://cambiotraining.github.io/quarto-course-template/materials/01-render_guidelines.html) for guidelines on setup, how to render the course site, how files/directories are organised (including course data and scripts), and some of the conventions used for lesson content.
 
 --------------------------------------------------------------------------------
 
@@ -48,6 +48,9 @@ See our [course template page](https://cambiotraining.github.io/quarto-course-te
     - Select "Read and write permissions".
     - Tick "Allow GitHub Actions to create and approve pull requests".
 
+- If the course distributes data or scripts to participants, upload them to Dropbox and set the public-shared URL in the `URL` variable of `utils/download_course_files.sh`.
+  See `data_prep/README.md` and `course_files/README.md` for how these files are organised (otherwise, leave `data_prep/`, `participant_scripts/` and `course_files/` as they are).
+
 - Add/push your files as you would normally do for a new repository.
 
 - After the first push, the site will be rendered to the `gh-pages` branch automatically.
@@ -67,6 +70,7 @@ Here is a potential workflow:
   - `materials/_chapters.yml` - adjust the layout of your sections.
   - `index.md` - adjust the content for the front page (you may have this content already, and just need to copy/paste it here).
   - `setup.md` - if you had instructions for installing software, copy them here.
+- Organise any data/scripts following `data_prep/README.md` and `course_files/README.md`: scripts that produce the data go in `data_prep/`, hand-written participant scripts in `participant_scripts/`, and the data files themselves on Dropbox (`course_files/` is not tracked in git).
 - Test building the website with: `quarto render`.
   Your website homepage should be in `_site/index.html`.
 - Update the syntax used for exercises, callout boxes, tabsets, etc.
@@ -103,7 +107,7 @@ This should shrink the repository size, especially for courses with lots of plot
 
 #### Update course template
 
-The styling of the course is controled by an extension (`cambiotraining/crit-format`), which gets updated automatically using a GitHub Action that runs monthly.
+The styling of the course is controlled by an extension (`cambiotraining/crit-format`), which gets updated using a GitHub Action that runs twice a year (January and July) and opens a pull request with the changes.
 This way, if changes are made to the template, they propagate to all courses using it.
 
 However, if you want to manually update the template extension (and the other extensions used), you can run the following commands:
